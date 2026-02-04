@@ -1,0 +1,8 @@
+{
+  "name": "ShopBot AI Ledger",
+  "description": "A daily shop record-keeping application with an AI-powered ledger assistant and automated WhatsApp reminders.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
